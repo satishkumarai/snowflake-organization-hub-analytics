@@ -1,0 +1,14 @@
+*.sql.bak
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.snowflake/
+profiles.yml
+target/
+dbt_packages/
+
+.DS_Store
+.!*.DS_Store
+*.pem
